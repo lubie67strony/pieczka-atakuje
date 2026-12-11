@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uwaga, Pieczka! — gra o ZST Wodzisław</title>
+  <meta name="description" content="Uwaga, Pieczka! — pierwszoosobowa gra o szkole ZST Wodzisław. Zagraj w przeglądarce, bez instalacji.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:title" content="Uwaga, Pieczka! — zagraj w przeglądarce">
+  <meta property="og:description" content="Uciekaj przed Pieczką po korytarzach ZST Wodzisław. Bez instalacji, w przeglądarce.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ccircle cx='32' cy='34' r='17' fill='%23ffd24a'/%3E%3Ccircle cx='26' cy='31' r='2.6' fill='%230b0d10'/%3E%3Ccircle cx='38' cy='31' r='2.6' fill='%230b0d10'/%3E%3Cpath d='M26 40q6 5 12 0' stroke='%230b0d10' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#gra">Przejdź do gry</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Uwaga, Pieczka! — początek strony">
+      <svg class="brand__bun" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="24" cy="30" r="13" fill="#ffd24a"/>
+        <circle cx="42" cy="32" r="12" fill="#ffd24a"/>
+        <circle cx="33" cy="24" r="14" fill="#ffe27a"/>
+        <circle cx="27" cy="33" r="2.6" fill="#0b0d10"/>
+        <circle cx="40" cy="34" r="2.6" fill="#0b0d10"/>
+        <path d="M29 42q5 4 10 0" stroke="#0b0d10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span>Uwaga,&nbsp;Pieczka!</span>
+    </a>
+    <nav class="nav" aria-label="Nawigacja">
+      <a href="#gra">Gra</a>
+      <a href="#sterowanie">Sterowanie</a>
+      <a href="#o-grze">O grze</a>
+      <a class="nav__gh" href="https://github.com/lubie67strony/pieczka-atakuje" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Gra przeglądarkowa · bez instalacji</p>
+        <h1>Szkoła po lekcjach.<br><em>Pieczka na korytarzu.</em></h1>
+        <p class="lede">
+          Trzy piętra ZST Wodzisław, Grażyna na patrolu i Pieczka, która nie ma najlepszych zamiarów.
+          Chodź, biegaj, chowaj się i przetrwaj — wszystko w przeglądarce.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="gra.html">Uruchom grę</a>
+          <a class="btn btn--ghost" href="#sterowanie">Jak się steruje</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>3</strong><span>piętra</span></li>
+          <li><strong>v43</strong><span>wersja</span></li>
+          <li><strong>0&nbsp;MB</strong><span>instalacji</span></li>
+          <li><strong>WASD</strong><span>sterowanie</span></li>
+        </ul>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="screen">
+          <iframe src="gra.html" title="Podgląd gry Uwaga, Pieczka!" loading="lazy" tabindex="-1"></iframe>
+          <a class="screen__cta" href="gra.html">Kliknij, by zagrać</a>
+        </div>
+        <span class="spark spark--1"></span>
+        <span class="spark spark--2"></span>
+        <span class="spark spark--3"></span>
+      </div>
+    </section>
+
+    <section id="gra" class="play">
+      <div class="section-head">
+        <h2>Zagraj</h2>
+        <p>Gra otwiera się w pełnym oknie. Jeśli przeglądarka blokuje dźwięk, kliknij planszę.</p>
+      </div>
+      <div class="play__frame">
+        <iframe class="play__iframe" src="gra.html" title="Uwaga, Pieczka! — gra" allow="fullscreen; autoplay" allowfullscreen></iframe>
+      </div>
+      <p class="play__note">
+        Silnik: Three.js (dołączony w pliku). Gra to jeden samodzielny plik HTML —
+        <a href="gra.html" target="_blank" rel="noopener">otwórz w nowej karcie ↗</a>.
+      </p>
+    </section>
+
+    <section id="sterowanie" class="rules">
+      <div class="section-head">
+        <h2>Sterowanie</h2>
+        <p>PC: klawiatura i mysz. Telefon: drążek i przyciski na ekranie.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card__num">Ruch</span>
+          <h3>WASD + mysz</h3>
+          <p><b>WASD</b> chodzi, <b>Shift</b> biega, <b>mysz</b> rozgląda. Kursor jest zablokowany w oknie gry — wyjście przez <b>Esc</b>.</p>
+        </article>
+        <article class="card">
+          <span class="card__num">Akcje</span>
+          <h3>G, E, F, M</h3>
+          <p><b>G</b> — funkcja sali / akcja, <b>E</b> — vape, <b>F</b> — telefon, <b>M</b> — plan szkoły. <b>Spacja</b> robi „buch”.</p>
+        </article>
+        <article class="card">
+          <span class="card__num">Drzwi</span>
+          <h3>Otwierają się same</h3>
+          <p>Podejdź bardzo blisko — drzwi otworzą się automatycznie. Nie musisz nic wciskać, ale nie stój w progu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="o-grze" class="about">
+      <div class="section-head">
+        <h2>Co jest w środku</h2>
+        <p>Wersja v43, gotowa do testów.</p>
+      </div>
+      <div class="about__grid">
+        <div class="about__box">
+          <h3>Szkoła, którą znasz</h3>
+          <p>Plan ZST Wodzisław w skali ~76 m, trzy piętra, łącznik i sale z własnymi funkcjami. Plan otworzysz klawiszem <b>M</b>.</p>
+        </div>
+        <div class="about__box">
+          <h3>Systemy, nie tylko bieganie</h3>
+          <p>Podejrzenia, street cred, notatki do zebrania, CCTV, misje i dialogi. Jest co robić poza uciekaniem.</p>
+        </div>
+        <div class="about__box">
+          <h3>Jeden plik, zero internetu</h3>
+          <p>Cała gra i biblioteka 3D siedzą w jednym pliku HTML. Działa offline — wystarczy przeglądarka.</p>
+        </div>
+        <div class="about__box about__box--file">
+          <h3>Plik źródłowy</h3>
+          <p><a href="gra.html" download>Pobierz grę (HTML)</a> · <a href="INSTRUKCJA.txt">instrukcja</a> · <a href="https://github.com/lubie67strony/pieczka-atakuje" target="_blank" rel="noopener">kod na GitHubie</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Uwaga, Pieczka! v43 — projekt o ZST Wodzisław. Strona i hosting: <a href="https://github.com/lubie67strony/pieczka-atakuje" target="_blank" rel="noopener">lubie67strony/pieczka-atakuje</a>.</p>
+    <p class="footer__fine">Gra zapisuje postępy lokalnie w przeglądarce. Bez kont, bez cookies reklamowych.</p>
+  </footer>
+
+  <script>
+    // Na telefonach iframe z grą w hero zasłaniałby stronę — chowamy go.
+    if (matchMedia('(max-width: 860px)').matches) {
+      document.querySelector('.hero__art')?.setAttribute('hidden', '');
+    }
+  </script>
+</body>
+</html>

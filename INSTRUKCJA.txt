@@ -1,0 +1,8 @@
+Uwaga, Pieczka! — v43
+
+Uruchomienie na PC:
+1. Wypakuj ZIP do wybranego folderu.
+2. Otwórz „Uwaga, Pieczka! v43.html” w aktualnej przeglądarce (Chrome, Edge lub Firefox).
+3. Sterowanie: WASD — ruch, mysz — rozglądanie, G — akcja, E — vape, Shift — bieg. Drzwi otwierają się automatycznie po podejściu bardzo blisko.
+
+Gra jest pojedynczym plikiem HTML z dołączoną biblioteką Three.js.
